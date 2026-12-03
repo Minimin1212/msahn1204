@@ -105,7 +105,19 @@ AI가 쓴 티가 나는 글을 고칩니다. 소설은 이야기 구조부터, �
 **법률 자문이 아니라 참고용 초안입니다.** 실제 서비스에 쓰기 전에 변호사 검토를 받으세요(`DISCLAIMER.md`).
 EU, 미국, 일본용 스킬은 넣지 않았습니다. 필요하면 원본 저장소에서 추가할 수 있습니다.
 
+## 논문 인용 검증·문헌·답변서 (ARIS에서 가져온 스킬 3개)
+
+[wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)(ARIS)에서 논문과 관련된 스킬 3개만 `.claude/skills/`에 넣었습니다.
+
+- `citation-audit`: 참고문헌이 실제로 있는 논문인지, 저자와 연도가 맞는지, 그 논문이 인용된 주장을 뒷받침하는지 확인합니다.
+- `research-lit`: 논문을 찾고 관련 연구를 정리합니다.
+- `rebuttal`: 외부 심사 의견을 분석해서 글자 수 제한에 맞는 답변서를 씁니다.
+- `shared-references`: 위 스킬들이 읽는 공용 문서입니다. 스킬 폴더가 아니니 지우지 마세요.
+
+ARIS 전체 설치에서 만들어지는 설정(`.aris/`)과 도구 스크립트는 가져오지 않았습니다. 외부 심사자(Codex 등) 연결이 없으면 심사 단계는 제한됩니다.
+이 스킬들은 설명 파일에 `Bash(*)`(모든 셸 명령) 사용 권한이 적혀 있습니다. 같은 일을 하는 ARS의 `citation-check`, `deep-research`, `rebuttal-audit`과 겹치니 먼저 ARS를 써 보세요.
+
 ## 참고
 
-- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT, privacy-kr은 Apache 2.0
+- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT, privacy-kr은 Apache 2.0, ARIS 스킬은 MIT
 - 한국어 문서: https://github.com/Imbad0202/academic-research-skills/blob/main/README.ko-KR.md
