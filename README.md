@@ -98,7 +98,14 @@ AI가 쓴 티가 나는 글을 고칩니다. 소설은 이야기 구조부터, �
 
 영어와 중국어 중심입니다. 한국어 규칙은 들어 있지 않으니 한국어 글은 `/humanize-korean`을 쓰세요.
 
+## 개인정보처리방침·이용약관 초안 (/privacy-kr)
+
+[kimlawtech/korean-privacy-terms](https://github.com/kimlawtech/korean-privacy-terms)의 한국 개인정보보호법용 스킬 `privacy-kr`이 `.claude/skills/privacy-kr/`에 들어 있습니다.
+`/privacy-kr`을 입력하면 서비스에 대한 질문에 답하는 인터뷰로 개인정보처리방침과 이용약관 초안을 만들고, Next.js 프로젝트라면 동의 모달과 쿠키 배너 컴포넌트도 만듭니다.
+**법률 자문이 아니라 참고용 초안입니다.** 실제 서비스에 쓰기 전에 변호사 검토를 받으세요(`DISCLAIMER.md`).
+EU, 미국, 일본용 스킬은 넣지 않았습니다. 필요하면 원본 저장소에서 추가할 수 있습니다.
+
 ## 참고
 
-- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT
+- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT, privacy-kr은 Apache 2.0
 - 한국어 문서: https://github.com/Imbad0202/academic-research-skills/blob/main/README.ko-KR.md
