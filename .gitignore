@@ -1,2 +1,4 @@
 node_modules/
 .playback-notes/
+__pycache__/
+*.pyc

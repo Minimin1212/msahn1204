@@ -117,7 +117,27 @@ EU, 미국, 일본용 스킬은 넣지 않았습니다. 필요하면 원본 저�
 ARIS 전체 설치에서 만들어지는 설정(`.aris/`)과 도구 스크립트는 가져오지 않았습니다. 외부 심사자(Codex 등) 연결이 없으면 심사 단계는 제한됩니다.
 이 스킬들은 설명 파일에 `Bash(*)`(모든 셸 명령) 사용 권한이 적혀 있습니다. 같은 일을 하는 ARS의 `citation-check`, `deep-research`, `rebuttal-audit`과 겹치니 먼저 ARS를 써 보세요.
 
+## 논문 작성 점검 스킬 10개 (scholarly-agent-skills에서 가져옴)
+
+[hideshi/scholarly-agent-skills](https://github.com/hideshi/scholarly-agent-skills)의 영어판 스킬 중 10개를 `.claude/skills/`에 넣었습니다. 이 스킬들은 저장소 맨 위의 `scripts/`, `config/`, `rules/en/` 폴더를 읽으므로 지우거나 옮기지 마세요.
+
+- `research-plan-workshop`: 질문을 주고받으며 연구 질문, 독자와 투고처, 완성의 기준을 한 장짜리 계획으로 정리합니다.
+- `literature-search`: OpenAlex, arXiv, Crossref, Semantic Scholar에서 논문을 검색해 문헌 표를 만듭니다.
+- `literature-gap-analysis`: 선행 연구가 도달한 지점과 내 주장의 새로움 사이의 빈틈을 찾습니다.
+- `counter-argument-tdd`: 쓰기 전에 예상 반론을 먼저 나열하고 그 반론을 이겨 내도록 씁니다.
+- `claim-evidence-gate`: 주장마다 근거(원자료, 데이터, 인용)가 있는지 점검합니다.
+- `citation-traceability-audit`: 본문의 인용과 참고문헌이 일대일로 맞는지 점검하고 `references.md`를 만듭니다.
+- `source-criticism-gate`: 출처의 신뢰도를 등급으로 평가합니다.
+- `reviewer-readability-check`: 내부 코드나 시각 표시가 본문에 새어 나왔는지, 절 번호가 맞는지 점검합니다.
+- `pre-submission-triage`: 투고 전 점검 결과를 고칠 것, 검토할 것, 괜찮은 것으로 나눕니다.
+- `prose-style-guide`: 독자가 논증을 따라가기 쉬운 영어 학술 문체를 안내합니다.
+
+**문헌 검색에는 본인 연락처 이메일이 필요합니다.** 환경 변수 `SCHOLARLY_CONTACT_EMAIL`에 넣어서 쓰세요. 이 저장소는 공개이므로 `config/literature_providers.json`의 `contact_email`에는 **절대 이메일을 적지 마세요.**
+`source-criticism-gate`는 허용 목록에 없는 출처를 모두 거절합니다. `config/trusted_domains.json`에 본인이 믿는 학술 도메인을 추가해야 쓸 만합니다.
+클라우드 세션은 문헌 검색 서비스 접속이 막혀 있어서 `literature-search`가 동작하지 않습니다. 내 컴퓨터에서 쓰거나 환경 설정에서 해당 사이트를 허용해야 합니다.
+논문 쓰기를 돕는 도구이며, 내용과 출처에 대한 책임은 저자에게 있습니다(원본 `DISCLAIMER.md`).
+
 ## 참고
 
-- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT, privacy-kr은 Apache 2.0, ARIS 스킬은 MIT
+- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT, privacy-kr은 Apache 2.0, ARIS 스킬과 scholarly-agent-skills는 MIT
 - 한국어 문서: https://github.com/Imbad0202/academic-research-skills/blob/main/README.ko-KR.md
