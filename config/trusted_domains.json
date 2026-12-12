@@ -1,9 +1,45 @@
 {
-  "description": "Project-specific custom trusted domain allowlist for source criticism audit",
+  "description": "Project-specific trusted domain allowlist for the source criticism audit. These lists add to the built-in ones in scripts/evaluate_source_trust.py (arxiv.org, sciencedirect.com, springer.com, wiley.com, jstor.org, openalex.org, crossref.org, worldbank.org, imf.org, oecd.org, who.int, .gov, .edu, .ac.uk and others). tier_1: peer-reviewed publishers, citation indexes, and national statistics or central banks. tier_2: government agencies, universities, public research institutes, and repositories or aggregators whose items still need a manual check (preprints are not peer reviewed). Edit this file to match your field.",
   "tier_1": [
-    "example-academic-journal.org"
+    "doi.org",
+    "nature.com",
+    "science.org",
+    "cell.com",
+    "pnas.org",
+    "plos.org",
+    "biomedcentral.com",
+    "springeropen.com",
+    "sagepub.com",
+    "cambridge.org",
+    "academic.oup.com",
+    "annualreviews.org",
+    "acm.org",
+    "aps.org",
+    "ncbi.nlm.nih.gov",
+    "kci.go.kr",
+    "riss.kr",
+    "kosis.kr",
+    "kostat.go.kr",
+    "bok.or.kr",
+    "europa.eu",
+    "bis.org",
+    "wto.org",
+    "ilo.org",
+    "unesco.org"
   ],
   "tier_2": [
-    "example-local-agency.gov.ph"
+    ".go.kr",
+    ".ac.kr",
+    ".re.kr",
+    ".or.kr",
+    "kdi.re.kr",
+    "ssrn.com",
+    "osf.io",
+    "zenodo.org",
+    "biorxiv.org",
+    "medrxiv.org",
+    "dbpia.co.kr",
+    "kiss.kstudy.com",
+    "scholar.google.com"
   ]
 }
