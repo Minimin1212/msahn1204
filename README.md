@@ -153,7 +153,7 @@ ARIS 전체 설치에서 만들어지는 설정(`.aris/`)과 도구 스크립트
 
 - 사용: "○○ 주제로 문헌고찰 해줘", `/literature-review`
 - 원본이 작성자 컴퓨터 경로의 `paper-search` 스킬을 먼저 쓰도록 되어 있습니다. 그 스킬은 설치하지 않았으므로 웹 검색으로 대신합니다.
-- DOI 검증(`scripts/verify_citations.py`)은 api.crossref.org 접속이 필요한데 클라우드 환경에서는 막혀 있습니다.
+- DOI 검증(`scripts/verify_citations.py`)은 doi.org와 api.crossref.org 접속이 필요합니다. `msahn1204` 클라우드 환경에 허용해 두었고, 진짜 DOI는 통과하고 없는 DOI는 실패하는 것을 확인했습니다.
 - PDF 변환은 pandoc과 xelatex이 필요합니다. 클라우드 환경에는 pandoc만 있습니다.
 - ARS의 `deep-research`·`lit-review`, `citation-audit`과 겹칩니다.
 
