@@ -147,7 +147,17 @@ ARIS 전체 설치에서 만들어지는 설정(`.aris/`)과 도구 스크립트
 - Semantic Scholar 무료 API 키(`S2_API_KEY`)가 없으면 한 번에 5~20분 걸립니다.
 - 인용이 아주 많은 논문(수십만 회)은 최신 인용 3000건 위주로 훑기 때문에 2018~2022년 대표 후속 논문이 빠질 수 있습니다.
 
+## 체계적 문헌고찰 한 편 쓰기 (literature-review)
+
+[pinshuai/literature-review-skill](https://github.com/pinshuai/literature-review-skill)(MIT)의 스킬이 `.claude/skills/literature-review/`에 들어 있습니다. 연구 질문 설정, 여러 데이터베이스 검색, 선별, 자료 추출, 주제별 종합, 모든 DOI 검증, PDF 변환의 7단계로 문헌고찰 한 편을 씁니다. 최소 30~50편이라는 기준이 있고 원고 틀(`assets/review_template.md`)도 있습니다.
+
+- 사용: "○○ 주제로 문헌고찰 해줘", `/literature-review`
+- 원본이 작성자 컴퓨터 경로의 `paper-search` 스킬을 먼저 쓰도록 되어 있습니다. 그 스킬은 설치하지 않았으므로 웹 검색으로 대신합니다.
+- DOI 검증(`scripts/verify_citations.py`)은 api.crossref.org 접속이 필요한데 클라우드 환경에서는 막혀 있습니다.
+- PDF 변환은 pandoc과 xelatex이 필요합니다. 클라우드 환경에는 pandoc만 있습니다.
+- ARS의 `deep-research`·`lit-review`, `citation-audit`과 겹칩니다.
+
 ## 참고
 
-- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT, privacy-kr은 Apache 2.0, ARIS 스킬, scholarly-agent-skills, citation-snowball은 MIT
+- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT, privacy-kr은 Apache 2.0, ARIS 스킬, scholarly-agent-skills, citation-snowball, literature-review는 MIT
 - 한국어 문서: https://github.com/Imbad0202/academic-research-skills/blob/main/README.ko-KR.md
