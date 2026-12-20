@@ -137,7 +137,17 @@ ARIS 전체 설치에서 만들어지는 설정(`.aris/`)과 도구 스크립트
 클라우드 세션은 문헌 검색 서비스 접속이 막혀 있어서 `literature-search`가 동작하지 않습니다. 내 컴퓨터에서 쓰거나 환경 설정에서 해당 사이트를 허용해야 합니다.
 논문 쓰기를 돕는 도구이며, 내용과 출처에 대한 책임은 저자에게 있습니다(원본 `DISCLAIMER.md`).
 
+## 논문 한 편에서 읽을 목록 만들기 (citation-snowball)
+
+[Andy-LZH/citation-snowball](https://github.com/Andy-LZH/citation-snowball)(MIT, v1.4.0)이 `.claude/skills/citation-snowball/`에 들어 있습니다. 마음에 든 논문 하나(arXiv 번호, DOI, 제목)를 주면 그 논문이 비교한 기준 논문, 그 분야가 기대는 기초 논문, 영향력 있는 후속 논문, 최근 모델을 한 장의 읽을 목록으로 만들고 BibTeX도 만듭니다.
+
+- 예시: "arXiv 1706.03762에서 시작해서 읽을 논문 목록 만들어줘", "2020년 이후 인용 100회 이상만"
+- 결과 예시: `reading-maps/attention-is-all-you-need-reading-map.md`, `.bib`, 실행 기록 `...-run-notes.md`
+- 쓰려면 Semantic Scholar, arXiv, OpenAlex, Hugging Face 접속이 필요합니다. 클라우드 환경 설정의 허용 사이트에 이미 추가했습니다.
+- Semantic Scholar 무료 API 키(`S2_API_KEY`)가 없으면 한 번에 5~20분 걸립니다.
+- 인용이 아주 많은 논문(수십만 회)은 최신 인용 3000건 위주로 훑기 때문에 2018~2022년 대표 후속 논문이 빠질 수 있습니다.
+
 ## 참고
 
-- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT, privacy-kr은 Apache 2.0, ARIS 스킬과 scholarly-agent-skills는 MIT
+- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT, privacy-kr은 Apache 2.0, ARIS 스킬, scholarly-agent-skills, citation-snowball은 MIT
 - 한국어 문서: https://github.com/Imbad0202/academic-research-skills/blob/main/README.ko-KR.md
