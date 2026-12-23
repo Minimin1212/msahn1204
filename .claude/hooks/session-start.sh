@@ -1,6 +1,7 @@
 #!/bin/bash
 # Prepares the playback-notes skill in Claude Code cloud sessions:
-# installs Node.js 24 (the skill needs 24.15+) and the skill's npm packages.
+# installs Node.js 24 (the skill needs 24.15+) and the skill's npm packages,
+# and the unhwp Python package for the hwp-to-markdown skill.
 set -euo pipefail
 
 if [ "${CLAUDE_CODE_REMOTE:-}" != "true" ]; then
@@ -8,6 +9,12 @@ if [ "${CLAUDE_CODE_REMOTE:-}" != "true" ]; then
 fi
 
 cd "${CLAUDE_PROJECT_DIR:-.}"
+
+# unhwp (HWP/HWPX to Markdown) for the hwp-to-markdown skill, only if missing.
+# Optional: a failed install is reported but does not stop the session.
+if ! python3 -c "import unhwp" >/dev/null 2>&1; then
+  python3 -m pip install --quiet unhwp || echo "warning: could not install unhwp" >&2
+fi
 
 NODE_VERSION=v24.22.1
 NODE_DIR=/opt/node-$NODE_VERSION

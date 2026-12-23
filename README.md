@@ -157,7 +157,14 @@ ARIS 전체 설치에서 만들어지는 설정(`.aris/`)과 도구 스크립트
 - PDF 변환은 pandoc과 xelatex이 필요합니다. 클라우드 환경에는 pandoc만 있습니다.
 - ARS의 `deep-research`·`lit-review`, `citation-audit`과 겹칩니다.
 
+## 한글 문서(HWP/HWPX) 읽기 (hwp-to-markdown)
+
+[iyulab/unhwp](https://github.com/iyulab/unhwp)(MIT, 러스트 라이브러리)의 파이썬 패키지 `unhwp`를 쓰는 스킬이 `.claude/skills/hwp-to-markdown/`에 있습니다. `.hwp`나 `.hwpx` 파일을 첨부하고 "이 한글 문서 읽고 요약해줘"라고 하면 마크다운, 텍스트, 표(CSV), 이미지로 바꿔서 읽습니다. 클라우드 세션을 시작할 때 `pip install unhwp`가 자동으로 실행됩니다.
+- 시험한 것: unhwp 저장소의 HWPX 예시 파일 하나. HWP 5.0 파일과 큰 문서는 시험하지 못했습니다.
+- 배포용 문서(본문이 암호화된 HWP)는 변환하지 않습니다.
+- 이 저장소는 공개라서 변환한 비공개 문서의 내용을 커밋하지 마세요.
+
 ## 참고
 
-- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT, privacy-kr은 Apache 2.0, ARIS 스킬, scholarly-agent-skills, citation-snowball, literature-review는 MIT
+- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT, privacy-kr은 Apache 2.0, ARIS 스킬, scholarly-agent-skills, citation-snowball, literature-review, unhwp는 MIT
 - 한국어 문서: https://github.com/Imbad0202/academic-research-skills/blob/main/README.ko-KR.md
