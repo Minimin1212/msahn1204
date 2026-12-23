@@ -164,7 +164,16 @@ ARIS 전체 설치에서 만들어지는 설정(`.aris/`)과 도구 스크립트
 - 배포용 문서(본문이 암호화된 HWP)는 변환하지 않습니다.
 - 이 저장소는 공개라서 변환한 비공개 문서의 내용을 커밋하지 마세요.
 
+## 논문 한 편을 깊이 풀어 쓴 노트 만들기 (paper-wiki)
+
+[Geek96/paper-research-skill](https://github.com/Geek96/paper-research-skill)(MIT) 중 `paper-wiki` 스킬만 `.claude/skills/paper-wiki/`에 넣었습니다. 논문 PDF를 주면 요약이 아니라 장별로 풀어 쓴 노트와, 처음 보는 사람도 이해하도록 쓴 개념 항목(직관을 먼저 설명)을 마크다운으로 만들고, 논문이 10편쯤 쌓이면 논문 간 비교(종합)를 제안합니다. 논문 유형은 서베이, 방법, 벤치마크, 분석, 프레임워크, 기술 보고서 등 7가지입니다.
+
+- 예시: "이 논문 PDF를 deep dive 해줘", "wiki에 추가해줘" (한국어로 쓰려면 "한국어로"라고 말하세요. 원본 설정은 영어와 중국어 중심입니다)
+- Obsidian 연결 없이 쓰면 로컬 폴더에 마크다운 파일로 저장합니다. 저장하기 전에 주제 이름(폴더명)을 물어봅니다.
+- 같은 저장소의 나머지 4개(paper-research, paper-fetch, paper-zotero, paper-version)는 Zotero API 키와 MCP 서버 3개가 있어야 해서 넣지 않았습니다.
+- 시험해 보지는 않았습니다. 클라우드 세션의 결과물은 세션이 끝나면 사라지니 저장소에 커밋하거나 내려받으세요. 이 저장소는 공개이므로 비공개 논문의 노트는 커밋하지 마세요.
+
 ## 참고
 
-- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT, privacy-kr은 Apache 2.0, ARIS 스킬, scholarly-agent-skills, citation-snowball, literature-review, unhwp는 MIT
+- 라이선스: ARS와 scientific-figure-making은 CC BY-NC 4.0 (비상업적 이용만 가능), playback-notes는 MIT, knowledge-work-plugins 스킬은 Apache 2.0, grill-me, humanizer, humanize-korean, sepia는 MIT, privacy-kr은 Apache 2.0, ARIS 스킬, scholarly-agent-skills, citation-snowball, literature-review, unhwp, paper-wiki는 MIT
 - 한국어 문서: https://github.com/Imbad0202/academic-research-skills/blob/main/README.ko-KR.md
